@@ -1,4 +1,6 @@
 # sms-florin-mcp
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-flovoice53-tech-sms-florin-mcp-8115ea11/badge.svg)](https://www.tensorblock.co/mcp/servers/github-flovoice53-tech-sms-florin-mcp-8115ea11)
+
 
 [![npm version](https://img.shields.io/npm/v/sms-florin-mcp.svg)](https://www.npmjs.com/package/sms-florin-mcp)
 [![npm downloads](https://img.shields.io/npm/dm/sms-florin-mcp.svg)](https://www.npmjs.com/package/sms-florin-mcp)
